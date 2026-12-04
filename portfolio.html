@@ -166,6 +166,54 @@
     @keyframes lineGrow{from{width:0}to{width:36px}}
     @media(max-width:600px){.skill-row{grid-template-columns:1fr 2fr 36px;gap:8px;font-size:.82rem}}
     @media(prefers-reduced-motion:reduce){.typing-caret{display:none}.metric-line span,.skill-fill{transition:none;width:var(--progress,100%)}}
+
+    /* Alternating cinematic hobby feature rows */
+    .hobby-story{position:relative;display:grid;gap:30px;margin-top:34px}
+    .hobby-row{display:grid;grid-template-columns:.88fr 1.12fr;align-items:stretch;gap:28px;min-height:300px}
+    .hobby-row.reverse{grid-template-columns:1.12fr .88fr}
+    .hobby-text{align-self:center;padding:28px 30px;border:1px solid #283858;border-radius:24px;background:linear-gradient(145deg,#17223bdf,#10172bdf);position:relative;overflow:hidden}
+    .hobby-text:before{content:"";position:absolute;left:0;top:20px;bottom:20px;width:3px;background:linear-gradient(180deg,#48c8ff,#a78bfa);border-radius:5px}
+    .hobby-kicker{font-size:.74rem;letter-spacing:.2em;color:#7dd3fc;font-weight:800}
+    .hobby-text h3{font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.12;margin:14px 0 12px;letter-spacing:-.04em}
+    .hobby-text p{font-size:1.05rem;color:#b8c5dc;max-width:440px;margin:0}
+    .hobby-pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:23px}
+    .hobby-pills span{font-size:.82rem;padding:7px 12px;border:1px solid #7c83db66;border-radius:99px;background:#111a30;color:#e4eaff}
+    .hobby-media{position:relative;min-height:300px;overflow:hidden;border-radius:26px;border:1px solid #667ebc66;background:#111b30;isolation:isolate;box-shadow:0 18px 55px #0005;transform:translateZ(0)}
+    .hobby-media:after{content:"";position:absolute;inset:10px;border:1px solid #ffffff2b;border-radius:18px;pointer-events:none}
+    .hobby-media img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;filter:saturate(1.12) contrast(1.04);animation:cinematicPan 18s ease-in-out infinite alternate;transition:filter .6s ease}
+    .hobby-media:hover img{filter:saturate(1.28) contrast(1.08)}
+    .media-shade{position:absolute;inset:0;background:linear-gradient(90deg,#07102088,transparent 72%),linear-gradient(0deg,#070d1ccc,transparent 55%);pointer-events:none}
+    .media-label{position:absolute;left:25px;top:24px;color:white;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-shadow:0 2px 8px #000;display:flex;align-items:center;gap:9px}
+    .live-dot{width:8px;height:8px;border-radius:50%;background:#ff536e;box-shadow:0 0 12px #ff536e;animation:livePulse 1.2s steps(2) infinite}
+    .media-caption{position:absolute;left:25px;bottom:24px;color:#f1f5ff;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-shadow:0 2px 10px #000}
+    .timeline-overlay{position:absolute;left:25px;right:25px;bottom:56px;height:34px;border-radius:7px;background:#081326c9;border:1px solid #ffffff44;display:flex;gap:5px;align-items:center;padding:6px;overflow:hidden}
+    .timeline-overlay span{height:9px;border-radius:3px;background:linear-gradient(90deg,#35b7ef,#a48bfa);animation:timelinePulse 3s ease-in-out infinite alternate}
+    .timeline-overlay span:nth-child(1){width:25%}.timeline-overlay span:nth-child(2){width:32%;animation-delay:.5s}.timeline-overlay span:nth-child(3){width:27%;background:linear-gradient(90deg,#d18a73,#e6b46c);animation-delay:1s}
+    .timeline-overlay i{position:absolute;left:15%;top:0;bottom:0;width:2px;background:#fff;box-shadow:0 0 9px #fff;animation:timelineScrub 7s linear infinite}
+    .drone-media{border-color:#5ecbfa88}
+    .drone-media img{animation:droneLandscape 22s ease-in-out infinite alternate}
+    .drone-path{position:absolute;left:12%;top:38%;width:75%;height:30%;border-top:2px dashed #8de7ffcc;border-radius:50%;transform:rotate(-9deg);filter:drop-shadow(0 0 5px #48cfff);animation:pathGlow 3s ease-in-out infinite}
+    .drone-path:after{content:"";position:absolute;left:72%;top:-7px;width:12px;height:12px;border-radius:50%;background:#d9faff;box-shadow:0 0 18px 6px #48cfff;animation:flightDot 5s ease-in-out infinite}
+    .drone-hud{position:absolute;left:25px;right:25px;top:24px;display:flex;justify-content:space-between;color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.13em;text-shadow:0 2px 8px #000}
+    .rec-time{margin-left:auto;font-variant-numeric:tabular-nums}
+    .focus-corners{position:absolute;inset:22% 23%;border:1px solid #d7f7ff9c;animation:focusTrack 4s ease-in-out infinite}
+    .focus-corners:before,.focus-corners:after{content:"";position:absolute;width:24px;height:24px;border-color:#e8faff;border-style:solid}
+    .focus-corners:before{left:-1px;top:-1px;border-width:2px 0 0 2px}.focus-corners:after{right:-1px;bottom:-1px;border-width:0 2px 2px 0}
+    .audio-bars{position:absolute;right:26px;bottom:26px;height:34px;display:flex;align-items:center;gap:4px}
+    .audio-bars i{width:3px;border-radius:3px;background:#77e3f6;height:8px;box-shadow:0 0 8px #77e3f6;animation:audioDance .55s ease-in-out infinite alternate}
+    .audio-bars i:nth-child(2n){animation-delay:-.25s}.audio-bars i:nth-child(3n){animation-delay:-.4s}.audio-bars i:nth-child(4n){animation-delay:-.15s}
+    @keyframes cinematicPan{0%{transform:scale(1.02) translate3d(0,0,0)}100%{transform:scale(1.15) translate3d(-2%,-1%,0)}}
+    @keyframes droneLandscape{0%{transform:scale(1.08) translate3d(-1%,0,0)}100%{transform:scale(1.22) translate3d(2%,-2%,0)}}
+    @keyframes livePulse{50%{opacity:.25}}
+    @keyframes timelinePulse{from{filter:brightness(.75)}to{filter:brightness(1.35)}}
+    @keyframes timelineScrub{from{left:12%}to{left:92%}}
+    @keyframes pathGlow{50%{opacity:.4;filter:drop-shadow(0 0 12px #48cfff)}}
+    @keyframes flightDot{0%{left:0}100%{left:96%}}
+    @keyframes focusTrack{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(1.06);opacity:1}}
+    @keyframes audioDance{from{height:5px}to{height:var(--bar-height,28px)}}
+    .audio-bars i:nth-child(3n){--bar-height:25px}.audio-bars i:nth-child(2n){--bar-height:17px}
+    @media(max-width:760px){.hobby-row,.hobby-row.reverse{grid-template-columns:1fr;gap:14px}.hobby-row.reverse .hobby-media{order:2}.hobby-row.reverse .hobby-text{order:1}.hobby-media{min-height:230px}.hobby-text{padding:24px}}
+    @media(prefers-reduced-motion:reduce){.hobby-media img,.live-dot,.timeline-overlay span,.timeline-overlay i,.drone-path,.drone-path:after,.focus-corners,.audio-bars i{animation:none!important}.hobby-media img{transform:none}}
     .contact{display:flex;gap:14px;flex-wrap:wrap}.contact a{border:1px solid var(--line);padding:12px 15px;border-radius:12px;transition:transform .25s ease,background .25s ease}
     .contact a:hover{transform:translateY(-3px);background:#162642;text-decoration:none}
     @keyframes heroEnter{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
@@ -238,13 +286,55 @@
   </section>
 
 
-  <section id="hobbies" class="reveal">
+  <section id="hobbies" class="reveal hobby-showcase">
     <div class="eyebrow">05 / Beyond work</div><h2>Interests & creative pursuits</h2>
     <p class="section-intro">Creative interests that keep me curious, expressive and observant.</p>
-    <div class="hobby-grid">
-      <article class="card hobby-card"><div class="hobby-scene edit-scene" aria-hidden="true"><div class="edit-preview"></div><div class="edit-controls"><div class="edit-control" style="--w:78%"></div><div class="edit-control" style="--w:48%"></div><div class="edit-control" style="--w:91%"></div><div class="edit-control" style="--w:62%"></div></div><div class="edit-track"><div class="edit-playhead"></div><div class="edit-track-row"><span class="clip" style="width:27%"></span><span class="clip" style="width:34%"></span><span class="clip" style="width:25%"></span></div><div class="wave-track"><i style="--h:8px"></i><i style="--h:5px"></i><i style="--h:10px"></i><i style="--h:6px"></i><i style="--h:9px"></i><i style="--h:4px"></i><i style="--h:10px"></i><i style="--h:7px"></i><i style="--h:5px"></i><i style="--h:9px"></i><i style="--h:6px"></i><i style="--h:10px"></i><i style="--h:5px"></i><i style="--h:8px"></i><i style="--h:6px"></i><i style="--h:9px"></i><i style="--h:5px"></i><i style="--h:8px"></i></div></div></div><div class="hobby-copy"><h3>Video Editing</h3><p>Editing and producing short-form video content, building storytelling and visual communication skills.</p></div></article>
-      <article class="card hobby-card"><div class="hobby-scene drone-scene" aria-hidden="true"><div class="drone-sun"></div><div class="drone-cloud"></div><div class="drone-cloud two"></div><div class="drone-hills back"></div><div class="drone-hills"></div><div class="drone-shadow"></div><div class="drone-craft"><div class="drone-arm left"></div><div class="drone-arm right"></div><div class="rotor a"></div><div class="rotor b"></div><div class="drone-body"></div><div class="drone-light"></div></div></div><div class="hobby-copy"><h3>Drone Videography</h3><p>Planning and shooting aerial footage with attention to detail and composition.</p></div></article>
-      <article class="card hobby-card"><div class="hobby-scene vlog-scene" aria-hidden="true"><div class="vlog-glow"></div><div class="focus-frame"></div><div class="vlog-camera"><div class="vlog-rec">REC</div><div class="vlog-lens"></div></div><div class="audio-meter"><i style="--h:7px"></i><i style="--h:12px"></i><i style="--h:5px"></i><i style="--h:15px"></i><i style="--h:8px"></i><i style="--h:13px"></i><i style="--h:6px"></i><i style="--h:16px"></i><i style="--h:9px"></i><i style="--h:13px"></i><i style="--h:5px"></i><i style="--h:11px"></i><i style="--h:7px"></i><i style="--h:15px"></i><i style="--h:8px"></i><i style="--h:12px"></i><i style="--h:5px"></i><i style="--h:10px"></i></div></div><div class="hobby-copy"><h3>Vlogging & Content Creation</h3><p>Scripting, presenting on camera and engaging an online audience.</p></div></article>
+
+    <div class="hobby-story">
+      <article class="hobby-row">
+        <div class="hobby-text">
+          <span class="hobby-kicker">01 · CREATE</span>
+          <h3>Video Editing</h3>
+          <p>Editing and producing short-form video content, building storytelling and visual communication skills.</p>
+          <div class="hobby-pills"><span>Editing</span><span>Color grading</span><span>Storytelling</span></div>
+        </div>
+        <div class="hobby-media editing-media">
+          <img src="https://images.pexels.com/photos/8100060/pexels-photo-8100060.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Video editor working at a multi-screen editing workstation" loading="lazy">
+          <div class="media-shade"></div><div class="media-label"><span class="live-dot"></span> EDITING IN PROGRESS</div>
+          <div class="timeline-overlay"><span></span><span></span><span></span><i></i></div>
+          <div class="media-caption">CUT · COLOUR · STORY</div>
+        </div>
+      </article>
+
+      <article class="hobby-row reverse">
+        <div class="hobby-media drone-media">
+          <img src="https://images.pexels.com/photos/15977291/pexels-photo-15977291.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Real camera drone flying above a misty mountain landscape" loading="lazy">
+          <div class="media-shade"></div><div class="drone-path"></div>
+          <div class="drone-hud"><span>● REC</span><span>4K · AERIAL VIEW</span></div>
+          <div class="media-caption">RISE ABOVE THE ORDINARY</div>
+        </div>
+        <div class="hobby-text">
+          <span class="hobby-kicker">02 · EXPLORE</span>
+          <h3>Drone Videography</h3>
+          <p>Planning and shooting aerial footage with attention to detail and composition.</p>
+          <div class="hobby-pills"><span>Aerial shots</span><span>Landscape</span><span>Cinematic</span></div>
+        </div>
+      </article>
+
+      <article class="hobby-row">
+        <div class="hobby-text">
+          <span class="hobby-kicker">03 · CONNECT</span>
+          <h3>Vlogging & Content Creation</h3>
+          <p>Scripting, presenting on camera and engaging an online audience.</p>
+          <div class="hobby-pills"><span>Vlogging</span><span>Content creation</span><span>Audience engagement</span></div>
+        </div>
+        <div class="hobby-media vlog-media">
+          <img src="https://images.pexels.com/photos/6593773/pexels-photo-6593773.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Content creator filming a vlog with a camera on a tripod" loading="lazy">
+          <div class="media-shade"></div><div class="media-label"><span class="live-dot"></span> REC <span class="rec-time">00:00:08</span></div>
+          <div class="focus-corners"></div><div class="audio-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="media-caption">YOUR STORY. YOUR VOICE.</div>
+        </div>
+      </article>
     </div>
   </section>
 
