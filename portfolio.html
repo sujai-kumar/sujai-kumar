@@ -18,13 +18,30 @@
     .sidecard,.card{background:linear-gradient(145deg,#17223b,#10182b);border:1px solid var(--line);border-radius:20px;padding:25px}.sidecard strong{display:block;font-size:1.1rem}.sidecard p{color:var(--muted);margin:.25rem 0 1rem}.stat{padding:14px 0;border-top:1px solid var(--line)}.stat:first-of-type{border-top:0}
     section{padding:54px 0}h2{font-size:2rem;letter-spacing:-.035em;margin:0 0 24px}.section-intro{color:var(--muted);max-width:760px;margin-top:-12px;margin-bottom:25px}
     .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card h3{margin:0 0 8px;font-size:1.12rem}.card p,.card li{color:var(--muted)}.card ul{padding-left:20px;margin-bottom:0}.taglist{display:flex;gap:9px;flex-wrap:wrap}.tag{border:1px solid var(--line);background:#111b30;color:#dce8ff;border-radius:999px;padding:7px 12px;font-size:.9rem}
-    .role{color:var(--accent);font-size:.9rem;font-weight:700}.date{color:#8796b4;font-size:.88rem}.timeline{display:grid;gap:16px}.contact{display:flex;gap:14px;flex-wrap:wrap}.contact a{border:1px solid var(--line);padding:12px 15px;border-radius:12px}
+    .role{color:var(--accent);font-size:.9rem;font-weight:700}.date{color:#8796b4;font-size:.88rem}.timeline{display:grid;gap:18px;position:relative;padding-left:25px}
+    .timeline:before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,var(--accent),var(--accent2));transform:scaleY(0);transform-origin:top;transition:transform 1.2s ease}
+    .timeline.is-visible:before{transform:scaleY(1)}
+    .timeline .card{position:relative;opacity:0;transform:translateX(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+    .timeline .card:before{content:"";position:absolute;left:-27px;top:30px;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px #7dd3fc22,0 0 18px #7dd3fc88}
+    .timeline.is-visible .card{opacity:1;transform:translateX(0)}
+    .timeline.is-visible .card:nth-child(2){transition-delay:.18s}.timeline.is-visible .card:nth-child(3){transition-delay:.36s}
+    .hobby-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .hobby-card{position:relative;overflow:hidden;min-height:190px;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+    .hobby-card:hover{transform:translateY(-8px);border-color:#7dd3fc88;box-shadow:0 18px 40px #0005}
+    .hobby-icon{font-size:2rem;display:inline-block;margin-bottom:15px;animation:float 3.4s ease-in-out infinite}
+    .hobby-card:nth-child(2) .hobby-icon{animation-delay:.45s}.hobby-card:nth-child(3) .hobby-icon{animation-delay:.9s}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+    .reveal.is-visible{opacity:1;transform:translateY(0)}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    @media(max-width:760px){.hobby-grid{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal,.timeline .card{opacity:1;transform:none}.timeline:before{transform:scaleY(1)}}
+    .contact{display:flex;gap:14px;flex-wrap:wrap}.contact a{border:1px solid var(--line);padding:12px 15px;border-radius:12px}
     footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.9rem}
     @media(max-width:760px){.hero{grid-template-columns:1fr;padding:70px 0 48px}.grid{grid-template-columns:1fr}.navlinks{gap:12px}.navlinks a:nth-child(2){display:none}}
   </style>
 </head>
 <body>
-<header><div class="wrap"><nav><a class="brand" href="#top">SUJAI S KUMAR</a><div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav></div></header>
+<header><div class="wrap"><nav><a class="brand" href="#top">SUJAI S KUMAR</a><div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#hobbies">Hobbies</a><a href="#contact">Contact</a></div></nav></div></header>
 <main id="top" class="wrap">
   <div class="hero">
     <div>
@@ -50,7 +67,7 @@
     </div>
   </section>
 
-  <section id="experience">
+  <section id="experience" class="reveal">
     <div class="eyebrow">02 / Experience</div><h2>Professional journey</h2>
     <div class="timeline">
       <article class="card"><div class="role">SCRUM MASTER · CUSTOMER SOLUTIONS & PRE-SALES</div><h3>FireFlink</h3><div class="date">November 2023 – Present · Earlier QA Lead / QA Test Engineer responsibilities</div><ul><li>Coordinate customer discussions, requirements, product demonstrations and POCs.</li><li>Translate customer needs into solution requirements with Engineering, QA and DevOps.</li><li>Present platform capabilities including AI-powered test generation, NLP, self-healing and root cause analysis.</li><li>Prepare technical and commercial proposals, pricing comparisons and solution presentations.</li><li>Support customer follow-ups, escalations, deployments and stakeholder updates.</li><li>Coordinate Agile ceremonies, QA activities, vendors, subscriptions and licence optimisation.</li></ul></article>
@@ -71,7 +88,7 @@
     </div>
   </section>
 
-  <section id="education">
+  <section id="education" class="reveal">
     <div class="eyebrow">04 / Education</div><h2>Education</h2>
     <div class="grid">
       <article class="card"><h3>Bachelor of Engineering</h3><p>Electronics and Communication<br>Vemana Institute of Technology, Bengaluru</p></article>
@@ -79,13 +96,33 @@
     </div>
   </section>
 
-  <section id="contact">
-    <div class="eyebrow">05 / Contact</div><h2>Let's start a conversation.</h2>
+
+  <section id="hobbies" class="reveal">
+    <div class="eyebrow">05 / Beyond work</div><h2>Interests & creative pursuits</h2>
+    <p class="section-intro">Creative interests that keep me curious, expressive and observant.</p>
+    <div class="hobby-grid">
+      <article class="card hobby-card"><span class="hobby-icon" aria-hidden="true">🎬</span><h3>Video Editing</h3><p>Editing and producing short-form video content, building storytelling and visual communication skills.</p></article>
+      <article class="card hobby-card"><span class="hobby-icon" aria-hidden="true">🚁</span><h3>Drone Videography</h3><p>Planning and shooting aerial footage with attention to detail and composition.</p></article>
+      <article class="card hobby-card"><span class="hobby-icon" aria-hidden="true">📹</span><h3>Vlogging & Content Creation</h3><p>Scripting, presenting on camera and engaging an online audience.</p></article>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="eyebrow">06 / Contact</div><h2>Let's start a conversation.</h2>
     <p class="section-intro">For opportunities and conversations around B2B SaaS, pre-sales, solutions consulting, account management, business development and sales & marketing.</p>
     <div class="contact"><a href="mailto:ssujai149@gmail.com">✉ ssujai149@gmail.com</a><a href="https://github.com/ssujai149-svg" target="_blank" rel="noopener">GitHub ↗</a></div>
   </section>
 </main>
 <footer><div class="wrap">© <span id="year"></span> Sujai S Kumar · Built as a personal portfolio.</div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script>
+      document.getElementById('year').textContent=new Date().getFullYear();
+      const revealItems=document.querySelectorAll('.reveal, .timeline');
+      if('IntersectionObserver' in window){
+        const observer=new IntersectionObserver((entries,obs)=>{
+          entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');obs.unobserve(entry.target);}});
+        },{threshold:.14});
+        revealItems.forEach(item=>observer.observe(item));
+      }else{revealItems.forEach(item=>item.classList.add('is-visible'));}
+    </script>
 </body>
 </html>
