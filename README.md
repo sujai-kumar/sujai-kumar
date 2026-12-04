@@ -1,150 +1,104 @@
-
 # Hi, I'm Sujai S Kumar 👋
 
-### Technical Pre-Sales | Solutions Consultant | B2B SaaS Account Management
+### B2B SaaS | Technical Pre-Sales | Account Management | Sales & Marketing
 
-📍 Bangalore, India
-
----
-
-## 👨‍💼 Professional Summary
-
-B2B SaaS professional with 5+ years of customer-facing experience across Technical Pre-Sales, Solutions Consulting, Account Management, Business Development, Marketing and Software Quality Assurance.
-
-Experienced in understanding customer requirements, solution mapping, product demonstrations, Proof of Concepts (POCs), technical and commercial proposals, pricing, renewals and customer relationship management.
-
-I bring a combination of technical knowledge and business understanding, helping customers identify the right solutions while working closely with Engineering, QA, DevOps and business teams.
+📍 Bengaluru, India  
+📧 [ssujai149@gmail.com](mailto:ssujai149@gmail.com)
 
 ---
 
-## 💼 Professional Experience
+## About Me
 
-### Scrum Master | FireFlink
-**November 2023 – Present**
+B2B SaaS professional with 5+ years of experience spanning sales and marketing, business development, technical pre-sales, solutions consulting, account management, customer engagement and software quality assurance.
 
-*Previously QA Lead and QA Test Engineer*
+I work at the intersection of business and technology—understanding customer challenges, mapping product capabilities to business needs, leading product demonstrations and Proof of Concepts (POCs), preparing technical and commercial proposals, and coordinating with internal teams to drive successful outcomes.
 
-**Customer Solutions & Pre-Sales**
-- Handle customer-facing communication for product updates, deployments and technical issues.
-- Coordinate customer Proof of Concepts (POCs).
-- Gather customer requirements and translate them into solution requirements.
-- Present AI-powered test case generation, NLP capabilities and integrations.
-- Manage customer follow-ups, escalations and resolution timelines.
+I also bring hands-on experience in Agile delivery, QA leadership, vendor and subscription management, and technology cost optimisation.
 
-**Technical & Commercial Proposals**
-- Prepare technical and commercial proposals for the FireFlink platform and Device Farm.
-- Create pricing proposals, comparison sheets and presentations.
-- Research cloud, private-cloud and Device Farm deployment options.
+## Professional Experience
 
-**Vendor & Commercial Management**
-- Evaluate and manage 10+ technology vendors across cloud hosting, AI tools and software licences.
-- Compare vendor pricing and negotiate commercial terms.
-- Coordinate subscription renewals, licence allocation and cost optimisation.
-- Led the company's transition from Cursor AI to Claude AI.
+### FireFlink — Scrum Master / Customer Solutions & Pre-Sales
+**November 2023 – Present**  
+*Earlier responsibilities included QA Lead and QA Test Engineer.*
 
-**Delivery Coordination & Leadership**
-- Conduct Scrum ceremonies and coordinate Development, QA and DevOps teams.
-- Lead QA team activities and mentor junior analysts.
-- Communicate project status, dependencies and risks to stakeholders.
+- Coordinate customer communication, requirements discussions, product demonstrations and Proof of Concepts.
+- Translate customer needs into product and solution requirements, working with Engineering, QA and DevOps teams.
+- Present platform capabilities, including AI-powered test case generation, NLP features, self-healing, root cause analysis and integrations.
+- Prepare technical proposals, commercial proposals, pricing comparisons, presentations and solution documentation.
+- Support account management through customer follow-ups, escalations, deployment coordination and stakeholder updates.
+- Coordinate Agile ceremonies, sprint activities, delivery dependencies and cross-functional execution.
+- Lead QA activities, support defect analysis and mentor team members.
+- Manage technology vendors, cloud hosting services, software subscriptions, renewals and licence allocation.
+- Evaluate vendor pricing and identify opportunities for cost optimisation.
+- Coordinated the transition from Cursor AI to Claude AI.
 
-### Associate Software Engineer | Test Yantra
+### Test Yantra — Associate Software Engineer
 **October 2023 – November 2023**
 
-- Prepared software testing reports and documentation.
+- Prepared software testing reports and technical documentation.
 - Collaborated with developers on defect analysis and root cause analysis.
+- Supported software quality and testing activities.
 
-### Assistant Marketing Manager | Beegru
+### Beegru — Assistant Marketing Manager
 **June 2020 – December 2022**
 
-**Business Development & Client Engagement**
-- Built business partnerships supporting customer acquisition and revenue generation.
-- Developed sales strategies to promote advertising offerings.
-- Conducted client discovery to understand business requirements.
-- Presented products and services and built long-term client relationships.
+- Supported business development, customer acquisition and partnership initiatives.
+- Developed and executed sales and marketing strategies to promote products and advertising offerings.
+- Identified prospective clients, understood business requirements and presented suitable solutions.
+- Built and maintained client relationships and supported ongoing engagement.
+- Conducted market and competitor research to identify business opportunities.
+- Planned marketing campaigns, promotional activities and budget tracking.
+- Coordinated with internal stakeholders to support campaign execution and business goals.
 
-**Marketing & Commercial Coordination**
-- Managed marketing budgets and monitored expenses.
-- Coordinated market research and competitor analysis.
-- Planned and executed marketing campaigns and promotional activities.
+## Core Skills
 
----
-
-## 🚀 Core Skills
-
+- B2B SaaS Sales & Business Development
 - Technical Pre-Sales & Solution Consulting
-- B2B SaaS Sales
-- Account Management
-- Business Development
-- Customer Relationship Management
+- Account Management & Customer Engagement
+- Sales Strategy & Marketing Campaigns
+- Product Demonstrations & POC Management
+- Customer Discovery & Requirement Gathering
+- Technical and Commercial Proposal Development
+- Pricing, Negotiation & Commercial Coordination
 - Customer Success & Stakeholder Management
-- Product Demonstrations & POC Coordination
-- Technical & Commercial Proposals
-- Pricing & Commercial Negotiation
-- Vendor Management
-- Marketing Strategy
-- Scrum & Agile Project Coordination
-- Software QA & Test Automation
+- Vendor, Procurement & Subscription Management
+- Agile, Scrum & Cross-Functional Delivery
+- QA Leadership, Software Testing & Defect Analysis
 
----
+## Tools & Technologies
 
-## 🛠️ Tools & Technologies
+**Sales, CRM & Collaboration**
+- Zoho CRM, LinkedIn Sales Navigator
+- Jira, Azure DevOps, ClickUp
 
-**CRM & Project Management**
-- Zoho CRM
-- LinkedIn Sales Navigator
-- Jira
-- Azure DevOps
-- ClickUp
+**Testing & Engineering**
+- FireFlink, Selenium, Postman, SQL, Python
+- API Testing, Test Automation, Root Cause Analysis
 
-**Cloud & Technical Tools**
-- AWS
-- OVHcloud
-- Postman
-- Selenium
-- SQL
-- Python
+**Cloud & Infrastructure**
+- AWS, OVHcloud, Private Cloud, Device Farm Solutions
 
-**AI Tools**
-- Claude AI
-- Cursor AI
-- Google Gemini
+**AI & Productivity**
+- Claude AI, Cursor AI, Google Gemini, Google AI Studio
 
-**Other Technology Areas**
-- B2B SaaS
-- AI & NLP Products
-- API Testing
-- Cloud & Private-Cloud Deployment
-- Device Farm Solutions
+## Education
 
----
+- **Bachelor of Engineering — Electronics and Communication**  
+  Vemana Institute of Technology, Bengaluru
+- **PUC** — The National College, Bengaluru
+- **SSLC** — St Mark's Public School
 
-## 🎓 Education
-
-**Bachelor of Engineering – Electronics and Communication**  
-Vemana Institute of Technology, Bangalore
-
-**PUC**  
-The National College, Bangalore
-
-**SSLC**  
-St Mark's Public School
-
----
-
-## 🌐 Languages
+## Languages
 
 - English
 - Kannada
 - Hindi
 
----
+## Connect
 
-## 📫 Connect With Me
-
-- **Email:** ssujai149@gmail.com
-- **Location:** Bangalore, India
+- **Email:** [ssujai149@gmail.com](mailto:ssujai149@gmail.com)
+- **GitHub:** [@ssujai149-svg](https://github.com/ssujai149-svg)
 
 ---
 
-⭐ Thank you for visiting my profile!
-
+*Thanks for visiting my GitHub profile!*
