@@ -131,6 +131,41 @@
     @keyframes glowPulse{50%{opacity:.55;transform:scale(1.25)}}
     @media(max-width:760px){.hobby-card{min-height:0}.hobby-scene{height:160px}}
     @media(prefers-reduced-motion:reduce){.hobby-scene *,body:before,body:after{animation:none!important}.drone-craft{transform:translate(70px,0)}}
+
+    /* Resume-wide motion: animated typography, metrics, skills and journey */
+    .hero h1 .gradient{display:inline-block;min-height:1.08em}
+    .typing-caret{display:inline-block;width:3px;height:.82em;margin-left:5px;vertical-align:-.04em;background:var(--accent);animation:caretBlink .8s steps(2) infinite}
+    .hero .eyebrow{animation:eyebrowIn .8s .12s both}
+    .hero .lead{animation:fadeRise .9s .35s both}
+    .hero .actions{animation:fadeRise .9s .52s both}
+    .sidecard .stat strong{background:linear-gradient(90deg,#fff,var(--accent));background-clip:text;-webkit-background-clip:text;color:transparent}
+    .stat-count{font-variant-numeric:tabular-nums}
+    .metric-line{height:3px;margin-top:8px;border-radius:10px;background:#263550;overflow:hidden}
+    .metric-line span{display:block;width:0;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:10px;transition:width 1.5s cubic-bezier(.2,.7,.2,1)}
+    .sidecard.is-visible .metric-line span{width:var(--progress)}
+    .timeline{--journey-progress:0}
+    .timeline:before{background:linear-gradient(180deg,var(--accent) 0%,var(--accent2) 100%);transform:scaleY(var(--journey-progress));transition:transform .12s linear}
+    .timeline .card{will-change:transform,opacity}
+    .timeline .card:after{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,var(--accent),transparent);opacity:0;transition:opacity .4s ease}
+    .timeline .card:hover:after{opacity:1}
+    .skill-group{margin-top:22px}
+    .skill-row{display:grid;grid-template-columns:minmax(120px,190px) 1fr 42px;align-items:center;gap:12px;margin:13px 0;color:var(--muted);font-size:.92rem}
+    .skill-track{height:8px;border-radius:99px;background:#26334e;overflow:hidden}
+    .skill-fill{display:block;width:0;height:100%;border-radius:99px;background:linear-gradient(90deg,#38bdf8,#a78bfa);box-shadow:0 0 15px #7dd3fc55;transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+    .skills-animated.is-visible .skill-fill{width:var(--level)}
+    .skill-percent{text-align:right;color:#dce8ff;font-variant-numeric:tabular-nums}
+    .section-number{display:inline-flex;align-items:center;gap:9px}
+    .section-number:after{content:"";display:inline-block;width:36px;height:1px;background:linear-gradient(90deg,var(--accent),transparent);animation:lineGrow 1s ease both}
+    .hobby-card{transform-style:preserve-3d}
+    .hobby-card:hover{transform:translateY(-9px) perspective(700px) rotateX(2deg)}
+    .hobby-copy{position:relative;z-index:1}
+    .reveal{transition-delay:var(--reveal-delay,0ms)}
+    @keyframes caretBlink{50%{opacity:0}}
+    @keyframes eyebrowIn{from{opacity:0;letter-spacing:.35em;transform:translateY(8px)}to{opacity:1;letter-spacing:.16em;transform:translateY(0)}}
+    @keyframes fadeRise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes lineGrow{from{width:0}to{width:36px}}
+    @media(max-width:600px){.skill-row{grid-template-columns:1fr 2fr 36px;gap:8px;font-size:.82rem}}
+    @media(prefers-reduced-motion:reduce){.typing-caret{display:none}.metric-line span,.skill-fill{transition:none;width:var(--progress,100%)}}
     .contact{display:flex;gap:14px;flex-wrap:wrap}.contact a{border:1px solid var(--line);padding:12px 15px;border-radius:12px;transition:transform .25s ease,background .25s ease}
     .contact a:hover{transform:translateY(-3px);background:#162642;text-decoration:none}
     @keyframes heroEnter{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
@@ -152,15 +187,15 @@
   <div class="hero">
     <div>
       <div class="eyebrow">Professional Portfolio · Bengaluru, India</div>
-      <h1>Business thinking.<br><span class="gradient">Technology solutions.</span></h1>
+      <h1>Business thinking.<br><span class="gradient" id="typed-headline" data-phrases="Technology solutions.|Customer-first thinking.|Business growth.">Technology solutions.</span><span class="typing-caret" aria-hidden="true"></span></h1>
       <p class="lead">I'm Sujai S Kumar, a B2B SaaS professional working across technical pre-sales, solutions consulting, account management, business development and sales & marketing—with a foundation in software QA and Agile delivery.</p>
       <div class="actions"><a class="btn primary" href="#contact">Let's connect</a><a class="btn" href="https://github.com/ssujai149-svg">GitHub profile ↗</a><a class="btn" href="mailto:ssujai149@gmail.com">Email me</a></div>
     </div>
     <aside class="sidecard">
       <div class="eyebrow">At a glance</div>
-      <div class="stat"><strong>5+ years</strong><p>Professional experience</p></div>
-      <div class="stat"><strong>B2B SaaS</strong><p>Pre-sales, customer solutions & account engagement</p></div>
-      <div class="stat"><strong>Cross-functional</strong><p>Sales, QA, Engineering, DevOps & business teams</p></div>
+      <div class="stat"><strong><span class="stat-count" data-count="5">0</span>+ years</strong><p>Professional experience</p><div class="metric-line"><span style="--progress:88%"></span></div></div>
+      <div class="stat"><strong>B2B SaaS</strong><p>Pre-sales, customer solutions & account engagement</p><div class="metric-line"><span style="--progress:94%"></span></div></div>
+      <div class="stat"><strong>Cross-functional</strong><p>Sales, QA, Engineering, DevOps & business teams</p><div class="metric-line"><span style="--progress:86%"></span></div></div>
     </aside>
   </div>
 
@@ -187,6 +222,12 @@
     <div class="card">
       <h3>Core skills</h3><div class="taglist">
         <span class="tag">B2B SaaS Sales</span><span class="tag">Technical Pre-Sales</span><span class="tag">Solution Consulting</span><span class="tag">Account Management</span><span class="tag">Business Development</span><span class="tag">Sales & Marketing</span><span class="tag">Customer Success</span><span class="tag">POC Management</span><span class="tag">Proposal Development</span><span class="tag">Commercial Coordination</span><span class="tag">Vendor Management</span><span class="tag">Scrum & Agile</span><span class="tag">QA & Test Automation</span>
+      </div>
+      <div class="skill-group skills-animated reveal"><h3>Capability snapshot</h3>
+        <div class="skill-row"><span>Technical Pre-Sales</span><span class="skill-track"><i class="skill-fill" style="--level:92%"></i></span><b class="skill-percent">92%</b></div>
+        <div class="skill-row"><span>Account Management</span><span class="skill-track"><i class="skill-fill" style="--level:88%"></i></span><b class="skill-percent">88%</b></div>
+        <div class="skill-row"><span>Business Development</span><span class="skill-track"><i class="skill-fill" style="--level:84%"></i></span><b class="skill-percent">84%</b></div>
+        <div class="skill-row"><span>QA & Test Automation</span><span class="skill-track"><i class="skill-fill" style="--level:86%"></i></span><b class="skill-percent">86%</b></div>
       </div>
       <h3 style="margin-top:26px">Tools & technology</h3><div class="taglist">
         <span class="tag">FireFlink</span><span class="tag">Jira</span><span class="tag">Azure DevOps</span><span class="tag">Zoho CRM</span><span class="tag">ClickUp</span><span class="tag">AWS</span><span class="tag">OVHcloud</span><span class="tag">Postman</span><span class="tag">Selenium</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Claude AI</span><span class="tag">Cursor AI</span><span class="tag">Google Gemini</span>
@@ -222,13 +263,32 @@
 <footer><div class="wrap">© <span id="year"></span> Sujai S Kumar · Built as a personal portfolio.</div></footer>
 <script>
       document.getElementById('year').textContent=new Date().getFullYear();
-      const revealItems=document.querySelectorAll('.reveal, .timeline');
-      if('IntersectionObserver' in window){
+      const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealItems=document.querySelectorAll('.reveal, .timeline, .sidecard');
+      revealItems.forEach((item,i)=>item.style.setProperty('--reveal-delay',Math.min(i%4,3)*110+'ms'));
+      const reveal=(item)=>{item.classList.add('is-visible');};
+      if('IntersectionObserver' in window && !reduceMotion){
         const observer=new IntersectionObserver((entries,obs)=>{
-          entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');obs.unobserve(entry.target);}});
+          entries.forEach(entry=>{if(entry.isIntersecting){reveal(entry.target);obs.unobserve(entry.target);}});
         },{threshold:.14});
         revealItems.forEach(item=>observer.observe(item));
-      }else{revealItems.forEach(item=>item.classList.add('is-visible'));}
+      }else{revealItems.forEach(reveal);}
+      const timeline=document.querySelector('.timeline');
+      if(timeline && !reduceMotion){
+        const updateJourney=()=>{const r=timeline.getBoundingClientRect();const vh=window.innerHeight||800;const p=Math.max(0,Math.min(1,(vh*.72-r.top)/(r.height+vh*.2)));timeline.style.setProperty('--journey-progress',p);};
+        window.addEventListener('scroll',updateJourney,{passive:true});updateJourney();
+      }
+      const counter=document.querySelector('.stat-count');
+      if(counter && !reduceMotion){
+        let started=false;const runCount=()=>{if(started)return;started=true;const end=Number(counter.dataset.count||5);const start=performance.now();const tick=(now)=>{const p=Math.min(1,(now-start)/1300);counter.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick);};requestAnimationFrame(tick);};
+        const countObserver=new IntersectionObserver((entries,obs)=>{if(entries[0].isIntersecting){runCount();obs.disconnect();}});countObserver.observe(counter);
+      }else if(counter){counter.textContent=counter.dataset.count||'5';}
+      const typed=document.getElementById('typed-headline');
+      if(typed && !reduceMotion){
+        const phrases=(typed.dataset.phrases||typed.textContent).split('|');let phrase=0,index=phrases[0].length,deleting=true;
+        const type=()=>{const word=phrases[phrase];if(deleting){index--;typed.textContent=word.slice(0,index);if(index<=0){deleting=false;phrase=(phrase+1)%phrases.length;setTimeout(type,350);return;}}else{index++;typed.textContent=phrases[phrase].slice(0,index);if(index>=phrases[phrase].length){deleting=true;setTimeout(type,1700);return;}}setTimeout(type,deleting?38:72);};
+        setTimeout(type,1900);
+      }
     </script>
 </body>
 </html>
