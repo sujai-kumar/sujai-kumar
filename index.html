@@ -57,6 +57,80 @@
     .hobby-card:nth-child(2):hover .hobby-icon{animation:droneLift .7s ease both}
     .hobby-card:nth-child(3):hover .hobby-icon{animation:cameraPulse .7s ease both}
     .timeline .card:before{animation:nodePulse 2.8s ease-in-out infinite}
+
+    /* Animated hobby showcases */
+    .hobby-grid{align-items:stretch}
+    .hobby-card{padding:0;min-height:360px;display:flex;flex-direction:column;overflow:hidden}
+    .hobby-scene{height:172px;position:relative;overflow:hidden;background:linear-gradient(135deg,#142743,#111a31);border-bottom:1px solid #ffffff12;isolation:isolate}
+    .hobby-copy{padding:22px 24px 25px;flex:1}
+    .hobby-copy h3{margin:0 0 9px}
+    .hobby-copy p{margin:0}
+    /* Video editing desk: preview, timeline, moving playhead and waveform */
+    .edit-scene{background:linear-gradient(145deg,#182b49,#10172b)}
+    .edit-preview{position:absolute;left:18px;top:15px;width:43%;height:83px;border:1px solid #8bb7df55;border-radius:9px;overflow:hidden;background:linear-gradient(160deg,#254d70 0 42%,#e5a76b 43% 48%,#263d58 49% 100%);box-shadow:0 8px 24px #0005}
+    .edit-preview:before{content:"";position:absolute;left:12%;bottom:0;width:45%;height:62%;background:linear-gradient(140deg,#5d8c9a,#263c58);clip-path:polygon(0 100%,45% 12%,100% 100%)}
+    .edit-preview:after{content:"";position:absolute;right:12%;bottom:0;width:45%;height:75%;background:linear-gradient(140deg,#a8c4b4,#385c65);clip-path:polygon(0 100%,55% 0,100% 100%)}
+    .edit-controls{position:absolute;right:16px;top:18px;display:grid;gap:8px;width:39%}
+    .edit-control{height:7px;border-radius:9px;background:#91a8c744;overflow:hidden}
+    .edit-control:after{content:"";display:block;height:100%;width:var(--w);background:linear-gradient(90deg,#54c8ef,#a78bfa);border-radius:9px}
+    .edit-track{position:absolute;left:18px;right:18px;bottom:16px;height:47px;border-radius:7px;background:#0a1224;border:1px solid #8ca6cc33;padding:6px;display:grid;gap:4px}
+    .edit-track-row{height:13px;display:flex;gap:4px;position:relative}
+    .clip{height:100%;border-radius:3px;background:linear-gradient(90deg,#367fa5,#6e68b5);animation:clipGlow 3s ease-in-out infinite alternate}
+    .clip:nth-child(2){background:linear-gradient(90deg,#b37b69,#d7a16e);animation-delay:.5s}
+    .clip:nth-child(3){background:linear-gradient(90deg,#5c9b91,#8ac7b4);animation-delay:1s}
+    .wave-track{display:flex;align-items:center;gap:2px;height:10px}
+    .wave-track i{display:block;width:3px;border-radius:3px;background:#8b83e8;animation:wave 850ms ease-in-out infinite alternate}
+    .wave-track i:nth-child(3n){animation-delay:-.4s}.wave-track i:nth-child(2n){animation-delay:-.2s}
+    .edit-playhead{position:absolute;z-index:2;top:8px;bottom:5px;left:8%;width:2px;background:#f5f7ff;box-shadow:0 0 9px #fff;animation:playhead 5s linear infinite}
+    .edit-playhead:before{content:"";position:absolute;top:-3px;left:-3px;border-left:4px solid transparent;border-right:4px solid transparent;border-top:6px solid #fff}
+    /* Drone: animated flight path, rotor blades and parallax landscape */
+    .drone-scene{background:linear-gradient(180deg,#183b59 0%,#39718a 65%,#203b49 100%)}
+    .drone-sun{position:absolute;width:42px;height:42px;right:34px;top:20px;border-radius:50%;background:#ffd99b;box-shadow:0 0 38px #ffd99b77;animation:sunPulse 4s ease-in-out infinite}
+    .drone-cloud{position:absolute;width:72px;height:17px;border-radius:30px;background:#d5e8e855;top:42px;left:-90px;animation:cloudDrift 13s linear infinite}
+    .drone-cloud:before,.drone-cloud:after{content:"";position:absolute;background:inherit;border-radius:50%;bottom:3px}
+    .drone-cloud:before{width:28px;height:28px;left:13px}.drone-cloud:after{width:22px;height:22px;left:36px}
+    .drone-cloud.two{top:72px;animation-duration:18s;animation-delay:-8s;transform:scale(.7)}
+    .drone-hills{position:absolute;bottom:0;left:0;width:120%;height:80px;background:#234d54;clip-path:polygon(0 100%,0 70%,18% 24%,34% 72%,54% 18%,76% 75%,90% 30%,100% 66%,100% 100%);animation:hillsShift 12s ease-in-out infinite alternate}
+    .drone-hills.back{height:104px;background:#6c9c91;opacity:.65;transform:translateX(-8%);animation-duration:17s}
+    .drone-craft{position:absolute;z-index:3;left:10%;top:44px;width:105px;height:54px;animation:droneFlight 6s ease-in-out infinite}
+    .drone-body{position:absolute;left:31px;top:18px;width:44px;height:18px;border-radius:50% 50% 40% 40%;background:linear-gradient(90deg,#d5e8f4,#748ba5);box-shadow:0 5px 12px #08152266}
+    .drone-body:after{content:"";position:absolute;left:17px;top:13px;width:10px;height:12px;border-radius:3px;background:#1b2639}
+    .drone-arm{position:absolute;top:20px;width:38px;height:4px;border-radius:4px;background:#b5c8d9}
+    .drone-arm.left{left:0}.drone-arm.right{right:0}
+    .rotor{position:absolute;top:9px;width:31px;height:4px;border-radius:100%;background:#e6f5ff;transform-origin:center;animation:rotorSpin .09s linear infinite}
+    .rotor.a{left:2px}.rotor.b{right:2px}
+    .drone-light{position:absolute;top:24px;left:48px;width:5px;height:5px;border-radius:50%;background:#65e6d0;box-shadow:0 0 10px #65e6d0;animation:lightBlink 1s steps(2) infinite}
+    .drone-shadow{position:absolute;z-index:2;bottom:17px;left:36%;width:70px;height:8px;border-radius:50%;background:#071c24aa;filter:blur(5px);animation:shadowMove 6s ease-in-out infinite}
+    /* Vlogging camera: recording lamp, focus box and active audio meter */
+    .vlog-scene{background:radial-gradient(ellipse at 50% 100%,#304c70,#141c34 72%)}
+    .vlog-glow{position:absolute;width:140px;height:140px;border-radius:50%;background:#8b5cf633;filter:blur(30px);left:calc(50% - 70px);top:5px;animation:glowPulse 3s ease-in-out infinite}
+    .vlog-camera{position:absolute;left:calc(50% - 66px);top:43px;width:132px;height:78px;border-radius:15px;background:linear-gradient(145deg,#536783,#1b2941);border:1px solid #a8c8e766;box-shadow:0 14px 25px #0006;animation:cameraFloat 4s ease-in-out infinite}
+    .vlog-camera:before{content:"";position:absolute;left:47px;top:-15px;width:38px;height:17px;border-radius:7px 7px 2px 2px;background:#6b7f9b;border:1px solid #b6cbe055}
+    .vlog-lens{position:absolute;left:43px;top:12px;width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 38% 35%,#a5d8e9 0 5%,#456f91 10%,#101b31 48%,#080e1d 66%);border:5px solid #9eafc4;box-shadow:0 0 0 4px #25344c}
+    .vlog-lens:after{content:"";position:absolute;inset:10px;border:1px solid #b3e7ff77;border-radius:50%;animation:lensPulse 2.5s ease-in-out infinite}
+    .vlog-rec{position:absolute;top:13px;left:14px;color:#ff8e9c;font-size:9px;font-weight:900;letter-spacing:1px}
+    .vlog-rec:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#ff526c;margin-right:5px;vertical-align:1px;animation:recBlink .9s steps(2) infinite}
+    .focus-frame{position:absolute;left:calc(50% - 84px);top:31px;width:168px;height:100px;border:1px solid #8be7ff66;border-radius:8px;animation:focusPulse 3s ease-in-out infinite}
+    .audio-meter{position:absolute;left:calc(50% - 80px);bottom:13px;width:160px;height:17px;display:flex;align-items:center;justify-content:center;gap:3px}
+    .audio-meter i{width:3px;border-radius:4px;background:#69d6e8;animation:wave .55s ease-in-out infinite alternate}
+    .audio-meter i:nth-child(2n){animation-delay:-.25s}.audio-meter i:nth-child(3n){animation-delay:-.4s}
+    @keyframes wave{from{height:3px;opacity:.5}to{height:var(--h,14px);opacity:1}}
+    @keyframes playhead{from{left:8%}to{left:92%}}
+    @keyframes clipGlow{from{filter:brightness(.8)}to{filter:brightness(1.25)}}
+    @keyframes cloudDrift{from{left:-90px}to{left:110%}}
+    @keyframes hillsShift{from{transform:translateX(-8%)}to{transform:translateX(0)}}
+    @keyframes droneFlight{0%,100%{transform:translate(0,0) rotate(-2deg)}25%{transform:translate(75px,-10px) rotate(2deg)}55%{transform:translate(155px,2px) rotate(-1deg)}80%{transform:translate(70px,-7px) rotate(1deg)}}
+    @keyframes rotorSpin{to{transform:rotate(360deg)}}
+    @keyframes lightBlink{50%{opacity:.25}}
+    @keyframes shadowMove{0%,100%{transform:translateX(-8px) scale(.85);opacity:.5}55%{transform:translateX(80px) scale(1.1);opacity:.8}}
+    @keyframes sunPulse{50%{box-shadow:0 0 55px #ffd99baa;transform:scale(1.06)}}
+    @keyframes cameraFloat{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-7px) rotate(1deg)}}
+    @keyframes lensPulse{50%{transform:scale(.72);opacity:.35}}
+    @keyframes recBlink{50%{opacity:.2}}
+    @keyframes focusPulse{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.04);opacity:1}}
+    @keyframes glowPulse{50%{opacity:.55;transform:scale(1.25)}}
+    @media(max-width:760px){.hobby-card{min-height:0}.hobby-scene{height:160px}}
+    @media(prefers-reduced-motion:reduce){.hobby-scene *,body:before,body:after{animation:none!important}.drone-craft{transform:translate(70px,0)}}
     .contact{display:flex;gap:14px;flex-wrap:wrap}.contact a{border:1px solid var(--line);padding:12px 15px;border-radius:12px;transition:transform .25s ease,background .25s ease}
     .contact a:hover{transform:translateY(-3px);background:#162642;text-decoration:none}
     @keyframes heroEnter{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
@@ -133,9 +207,9 @@
     <div class="eyebrow">05 / Beyond work</div><h2>Interests & creative pursuits</h2>
     <p class="section-intro">Creative interests that keep me curious, expressive and observant.</p>
     <div class="hobby-grid">
-      <article class="card hobby-card"><span class="hobby-icon" aria-hidden="true">🎬</span><h3>Video Editing</h3><p>Editing and producing short-form video content, building storytelling and visual communication skills.</p></article>
-      <article class="card hobby-card"><span class="hobby-icon" aria-hidden="true">🚁</span><h3>Drone Videography</h3><p>Planning and shooting aerial footage with attention to detail and composition.</p></article>
-      <article class="card hobby-card"><span class="hobby-icon" aria-hidden="true">📹</span><h3>Vlogging & Content Creation</h3><p>Scripting, presenting on camera and engaging an online audience.</p></article>
+      <article class="card hobby-card"><div class="hobby-scene edit-scene" aria-hidden="true"><div class="edit-preview"></div><div class="edit-controls"><div class="edit-control" style="--w:78%"></div><div class="edit-control" style="--w:48%"></div><div class="edit-control" style="--w:91%"></div><div class="edit-control" style="--w:62%"></div></div><div class="edit-track"><div class="edit-playhead"></div><div class="edit-track-row"><span class="clip" style="width:27%"></span><span class="clip" style="width:34%"></span><span class="clip" style="width:25%"></span></div><div class="wave-track"><i style="--h:8px"></i><i style="--h:5px"></i><i style="--h:10px"></i><i style="--h:6px"></i><i style="--h:9px"></i><i style="--h:4px"></i><i style="--h:10px"></i><i style="--h:7px"></i><i style="--h:5px"></i><i style="--h:9px"></i><i style="--h:6px"></i><i style="--h:10px"></i><i style="--h:5px"></i><i style="--h:8px"></i><i style="--h:6px"></i><i style="--h:9px"></i><i style="--h:5px"></i><i style="--h:8px"></i></div></div></div><div class="hobby-copy"><h3>Video Editing</h3><p>Editing and producing short-form video content, building storytelling and visual communication skills.</p></div></article>
+      <article class="card hobby-card"><div class="hobby-scene drone-scene" aria-hidden="true"><div class="drone-sun"></div><div class="drone-cloud"></div><div class="drone-cloud two"></div><div class="drone-hills back"></div><div class="drone-hills"></div><div class="drone-shadow"></div><div class="drone-craft"><div class="drone-arm left"></div><div class="drone-arm right"></div><div class="rotor a"></div><div class="rotor b"></div><div class="drone-body"></div><div class="drone-light"></div></div></div><div class="hobby-copy"><h3>Drone Videography</h3><p>Planning and shooting aerial footage with attention to detail and composition.</p></div></article>
+      <article class="card hobby-card"><div class="hobby-scene vlog-scene" aria-hidden="true"><div class="vlog-glow"></div><div class="focus-frame"></div><div class="vlog-camera"><div class="vlog-rec">REC</div><div class="vlog-lens"></div></div><div class="audio-meter"><i style="--h:7px"></i><i style="--h:12px"></i><i style="--h:5px"></i><i style="--h:15px"></i><i style="--h:8px"></i><i style="--h:13px"></i><i style="--h:6px"></i><i style="--h:16px"></i><i style="--h:9px"></i><i style="--h:13px"></i><i style="--h:5px"></i><i style="--h:11px"></i><i style="--h:7px"></i><i style="--h:15px"></i><i style="--h:8px"></i><i style="--h:12px"></i><i style="--h:5px"></i><i style="--h:10px"></i></div></div><div class="hobby-copy"><h3>Vlogging & Content Creation</h3><p>Scripting, presenting on camera and engaging an online audience.</p></div></article>
     </div>
   </section>
 
