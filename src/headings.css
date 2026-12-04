@@ -1,0 +1,10 @@
+/* Personalised heading and name alignment */
+:root{--heading-color:#f2efff}
+nav{position:relative}
+.brand{position:absolute;left:50%;transform:translateX(-50%);font-size:1.08rem;font-weight:900;letter-spacing:.045em;white-space:nowrap}
+h1,h2,h3,.hobby-copy h3,.hobby-text h3{color:var(--heading-color)}
+.gradient{background:none!important;background-image:none!important;-webkit-text-fill-color:var(--heading-color);color:var(--heading-color)!important;animation:none!important}
+@media(max-width:760px){
+  nav{flex-wrap:wrap}
+  .brand{position:static;transform:none;margin-right:auto}
+}
